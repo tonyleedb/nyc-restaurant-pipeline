@@ -1,0 +1,2 @@
+databricks-sql-connector==4.11.0
+requests
